@@ -149,11 +149,13 @@ def main() -> None:
                    "missing-container": "names a Part, subpart or Schedule that does not exist",
                    "level": f"no such subdivision at that level; the designation exists at {r.get('alts')}"}[st]
             add("ref-missing", r["inst"], r["uid"], r["path"], r["words"], why, target=tgt, status=st,
-                historic=r["historic"], amending=r.get("amending", False), alts=r.get("alts"))
+                historic=r["historic"], amending=r.get("amending", False), alts=r.get("alts"),
+                t_inst=r.get("t_inst"), t_uid=r.get("t_uid"), t_path=r.get("t_path"))
         elif st == "inactive":
             tgt = cite(insts[r["t_inst"]], r["t_uid"], r["t_path"])
             add("ref-inactive", r["inst"], r["uid"], r["path"], r["words"],
-                "names a provision that is repealed or revoked", target=tgt, historic=r["historic"])
+                "names a provision that is repealed or revoked", target=tgt, historic=r["historic"],
+                status=st, t_inst=r["t_inst"], t_uid=r["t_uid"], t_path=r["t_path"])
 
     # PCO links
     for line in open(BUILD / "links.jsonl"):
