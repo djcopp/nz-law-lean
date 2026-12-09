@@ -1,4 +1,4 @@
-/src/*.xml
+/src/
 /build/
 /.lake/
 __pycache__/
