@@ -238,6 +238,35 @@ class Parser:
                 if u is not keep:
                     u["uid"] = f"{uid}@{u['xml_id']}"
                     u["superseded_number"] = True
+        # the same within a unit: a repealed subdivision beside a later one with its designation (ERA s 100(4), (5))
+        for u in self.units:
+            seen: dict[str, list[dict]] = {}
+            for s_ in u["subs"]:
+                seen.setdefault(s_["path"], []).append(s_)
+            renamed: dict[str, str] = {}
+            for p, ss in seen.items():
+                if len(ss) < 2:
+                    continue
+                live = [x for x in ss if x["status"] == "inForce"]
+                keep = live[0] if live else ss[0]
+                k = 0
+                for x in ss:
+                    if x is not keep:
+                        k += 1
+                        renamed[id(x)] = f"{p}@{k}"
+            if renamed:
+                # a renamed subdivision takes its descendants with it (they follow it in document order)
+                cur_old, cur_new = None, None
+                for x in u["subs"]:
+                    if id(x) in renamed:
+                        cur_old, cur_new = x["path"], renamed[id(x)]
+                        x["path"] = cur_new
+                        x["superseded_designation"] = True
+                    elif cur_old and x["path"].startswith(cur_old + "/") and x["status"] != "inForce":
+                        x["path"] = cur_new + x["path"][len(cur_old):]
+                        x["superseded_designation"] = True
+                    else:
+                        cur_old = None
         # the id map pointed each element at the uid it had when read: re-point the renamed ones
         ren = {u["xml_id"]: u["uid"] for u in self.units if u.get("superseded_number")}
         if ren:

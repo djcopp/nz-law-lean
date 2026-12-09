@@ -281,6 +281,7 @@ def extract(res: Resolver, key: str, u: dict, path: str, text: str, out: list[di
     def emit(m, kind, name, tinst, tuid, tpath, r, extra=None):
         rec = {"inst": key, "uid": u["uid"], "path": path, "words": m.group(0).strip(), "kind": kind,
                "amending": bool(AMENDING.search(u.get("heading", ""))),
+               "title_unit": u.get("heading", "") == "Title",
                "name": name, "t_inst": tinst, "t_uid": tuid, "t_path": "/".join(tpath),
                "historic": bool(HISTORIC.search(t[max(0, m.start() - 160): m.end() + 160])),
                **r}
