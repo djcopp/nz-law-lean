@@ -111,19 +111,10 @@ def «f_adcb3605d72e» : Fault where
   basis := .mechanical
   citation := "PLEPA s 76(2)"
   words := "section 18"
-  explanation := "Section 76(2) is a transitional rule for children taken into care before 1 January 1988 and limits ss 8, 18 and 24; ss 18 and 24 are repealed and the leave windows it governs closed decades ago. The subsection is spent but still printed as live."
+  explanation := "Section 76(2) is a transitional rule for children taken into care before 1 January 1988 and limits ss 8, 18 and 24; ss 18 and 24 are repealed and the leave it governs could only have been taken decades ago. The subsection is spent but still printed as live."
 theorem «f_adcb3605d72e:certified» : «f_adcb3605d72e».certified = true := by decide
 
-def «f_d8692a20041f» : Fault where
-  id := "d8692a20041f"
-  kind := .expired
-  basis := .mechanical
-  citation := "PLEPA s 76(2)"
-  words := "section 24"
-  explanation := "Section 76(2) is a transitional rule for children taken into care before 1 January 1988 and limits ss 8, 18 and 24; ss 18 and 24 are repealed and the leave windows it governs closed decades ago. The subsection is spent but still printed as live."
-theorem «f_d8692a20041f:certified» : «f_d8692a20041f».certified = true := by decide
-
-def all : List Fault := [«f_0f4bac060249», «f_003ba5519070», «f_4865e2e1dd58», «f_0347bb6ca7f5», «f_dffe3565a5f9», «f_af696f3bf6eb», «f_4d9e16b2e690», «f_bcd001335846», «f_adcb3605d72e», «f_d8692a20041f»]
+def all : List Fault := [«f_0f4bac060249», «f_003ba5519070», «f_4865e2e1dd58», «f_0347bb6ca7f5», «f_dffe3565a5f9», «f_af696f3bf6eb», «f_4d9e16b2e690», «f_bcd001335846», «f_adcb3605d72e»]
 
 theorem all_certified : all.all Fault.certified = true := by decide
 
