@@ -1,0 +1,104 @@
+{
+ "era": {
+  "url": "https://www.legislation.govt.nz/act/public/2000/24/en/latest.xml",
+  "as_at": "2026-07-10",
+  "sha256": "ef953117206281dd9e514708a0ac57b67dacfb0d251551542a3ff9ae4aaeb101",
+  "bytes": 1776378
+ },
+ "ha": {
+  "url": "https://www.legislation.govt.nz/act/public/2003/129/en/latest.xml",
+  "as_at": "2023-12-20",
+  "sha256": "9f3ddd0dd30d9faec66b5f3c4b955cc32e8cb74f32666c7fb2fa70c15ecedf75",
+  "bytes": 330352
+ },
+ "mwa": {
+  "url": "https://www.legislation.govt.nz/act/public/1983/115/en/latest.xml",
+  "as_at": "2023-12-20",
+  "sha256": "9b8aca9d77f5d0f455d0ad99b21c27e66ada1b274d48f21d28f39e9c976a2b34",
+  "bytes": 72952
+ },
+ "wpa": {
+  "url": "https://www.legislation.govt.nz/act/public/1983/143/en/latest.xml",
+  "as_at": "2025-11-27",
+  "sha256": "d883c883e8f8cacf42ab89155e437bc74d9f3b785d2907fbf1ab0a41f2751d63",
+  "bytes": 53569
+ },
+ "plepa": {
+  "url": "https://www.legislation.govt.nz/act/public/1987/129/en/latest.xml",
+  "as_at": "2026-07-01",
+  "sha256": "b557d8b2bcb62c6699b87d96220bf0a60cb30246d9c2e089f4d5c74388cc6eeb",
+  "bytes": 522140
+ },
+ "epa": {
+  "url": "https://www.legislation.govt.nz/act/public/1972/118/en/latest.xml",
+  "as_at": "2025-05-14",
+  "sha256": "b6109fa7e21aad90add0e5ab0dea8d1e0b05eeba1638780616a59189e1e5420b",
+  "bytes": 402876
+ },
+ "vepa": {
+  "url": "https://www.legislation.govt.nz/act/public/1973/25/en/latest.xml",
+  "as_at": "2026-09-04",
+  "sha256": "c4fb187192513abae57d42e2a1f179d8e55a96f6736a8dc7ac086b6687fca987",
+  "bytes": 186218
+ },
+ "siwa": {
+  "url": "https://www.legislation.govt.nz/act/public/2022/52/en/latest.xml",
+  "as_at": "2022-09-30",
+  "sha256": "6508568528807730910e183a26f9faf3448415c2d415a2729cf2a84c0e806df3",
+  "bytes": 235827
+ },
+ "ecr": {
+  "url": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/250/en/latest.xml",
+  "as_at": "2026-07-01",
+  "sha256": "b912fe68e59e1d220f0f4097df149aacdd9eebd8c597aa9338634c566f5c594e",
+  "bytes": 376781
+ },
+ "erar": {
+  "url": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/186/en/latest.xml",
+  "as_at": "2023-12-20",
+  "sha256": "4a3b97f9b8a6a1110dc38ade66baae1e9d0053fe98f0aa6915784b855c8fe871",
+  "bytes": 186565
+ },
+ "erpm": {
+  "url": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/185/en/latest.xml",
+  "as_at": "2026-04-05",
+  "sha256": "5d614bd73d05f1b96987b62eae1ac7a027eaab04710536b0f4abed1a28b59180",
+  "bytes": 39205
+ },
+ "erin": {
+  "url": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/67/en/latest.xml",
+  "as_at": "2016-03-21",
+  "sha256": "cf422d84ab1e1a7d91b93aaa70019dc33a29c60ea40b10327020fa868d0abcd5",
+  "bytes": 23988
+ },
+ "ercg": {
+  "url": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/395/en/latest.xml",
+  "as_at": "2006-12-22",
+  "sha256": "3f01e1b26cf9233be9a6cdfe7577112a88bf30119474a4f69cad1ca3cfb63f88",
+  "bytes": 12984
+ },
+ "er6a": {
+  "url": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/58/en/latest.xml",
+  "as_at": "2021-03-29",
+  "sha256": "108c010d10000f1ca1e927951eec5a82ee9f3fcb68504a55f671f6154c31c35a",
+  "bytes": 14712
+ },
+ "mwo": {
+  "url": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/16/en/latest.xml",
+  "as_at": "2026-02-16",
+  "sha256": "24317a5c2c478b0f833bfc7117ddd7ea649488c37be863a49d68d5efd2de34ea",
+  "bytes": 16013
+ },
+ "pler": {
+  "url": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/68/en/latest.xml",
+  "as_at": "2021-03-01",
+  "sha256": "535e0230df4118f0a77ba806c865408f3bdba34ca46c6ecf87f52811689d2fdc",
+  "bytes": 91267
+ },
+ "siwr": {
+  "url": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/299/en/latest.xml",
+  "as_at": "nulldate",
+  "sha256": "60d5165944d09150be73f9dad4ae830949466a64e4558e024af24e6e25a1778e",
+  "bytes": 12919
+ }
+}

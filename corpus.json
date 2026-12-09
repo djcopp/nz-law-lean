@@ -1,0 +1,19 @@
+[
+  {"key": "era",   "title": "Employment Relations Act 2000",                                   "path": "act/public/2000/24"},
+  {"key": "ha",    "title": "Holidays Act 2003",                                               "path": "act/public/2003/129"},
+  {"key": "mwa",   "title": "Minimum Wage Act 1983",                                           "path": "act/public/1983/115"},
+  {"key": "wpa",   "title": "Wages Protection Act 1983",                                       "path": "act/public/1983/143"},
+  {"key": "plepa", "title": "Parental Leave and Employment Protection Act 1987",               "path": "act/public/1987/129"},
+  {"key": "epa",   "title": "Equal Pay Act 1972",                                              "path": "act/public/1972/118"},
+  {"key": "vepa",  "title": "Volunteers Employment Protection Act 1973",                       "path": "act/public/1973/25"},
+  {"key": "siwa",  "title": "Screen Industry Workers Act 2022",                                "path": "act/public/2022/52"},
+  {"key": "ecr",   "title": "Employment Court Regulations 2000",                               "path": "secondary-legislation/pco-drafted/2000/250"},
+  {"key": "erar",  "title": "Employment Relations Authority Regulations 2000",                 "path": "secondary-legislation/pco-drafted/2000/186"},
+  {"key": "erpm",  "title": "Employment Relations (Prescribed Matters) Regulations 2000",      "path": "secondary-legislation/pco-drafted/2000/185"},
+  {"key": "erin",  "title": "Employment Relations (Infringement and Reminder Notices) Regulations 2016", "path": "secondary-legislation/pco-drafted/2016/67"},
+  {"key": "ercg",  "title": "Employment Relations (Code of Good Faith for Public Health Sector) Order 2006", "path": "secondary-legislation/pco-drafted/2006/395"},
+  {"key": "er6a",  "title": "Employment Relations (Extending Part 6A Protections to Security Officers) Order 2021", "path": "secondary-legislation/pco-drafted/2021/58"},
+  {"key": "mwo",   "title": "Minimum Wage Order 2026",                                         "path": "secondary-legislation/pco-drafted/2026/16"},
+  {"key": "pler",  "title": "Parental Leave and Employment Protection Regulations 2016",       "path": "secondary-legislation/pco-drafted/2016/68"},
+  {"key": "siwr",  "title": "Screen Industry Workers (Registrar Functions and Other Prescribed Matters) Regulations 2022", "path": "secondary-legislation/pco-drafted/2022/299"}
+]

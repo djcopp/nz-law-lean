@@ -1,0 +1,6 @@
+/src/*.xml
+/build/
+/.lake/
+__pycache__/
+.venv/
+.env
