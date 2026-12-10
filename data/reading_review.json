@@ -1,0 +1,14 @@
+{
+  "ERA s 69N(1)(c)|invertedRule": {
+    "keep": true, "severity": "medium",
+    "note": "Reviewed: the logic holds (with 'or', para (c) is met by every agreement, since none can both provide for and expressly exclude the entitlements). Severity lowered from high: not checked against case law or the 2006 legislative history, and a court may read the paragraph purposively."
+  },
+  "PLER r 6(2)(b)|staleName": {
+    "keep": true, "severity": "low",
+    "note": "Reviewed: the office named no longer holds custody under the Oranga Tamariki Act 1989, but a machinery-of-government transfer provision outside the corpus may read the reference across; severity lowered from medium."
+  },
+  "PLER r 10(3)(b)|staleName": {
+    "keep": true, "severity": "low",
+    "note": "As for r 6(2)(b)."
+  }
+}
