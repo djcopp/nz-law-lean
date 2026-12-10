@@ -194,7 +194,535 @@ def «f_t-mwa-s9-apprent» : Fault where
   words := "Defence Act 1971; Post Office Act 1959; State Services Act 1962"
   explanation := "The exclusion for apprentices lists indentures under the Defence Act 1971, the Post Office Act 1959 and the State Services Act 1962, all repealed decades ago."
 
-def all : List Fault := [«f_0f4bac060249», «f_003ba5519070», «f_4865e2e1dd58», «f_0347bb6ca7f5», «f_dffe3565a5f9», «f_af696f3bf6eb», «f_4d9e16b2e690», «f_bcd001335846», «f_adcb3605d72e», «f_t-era-s137-fire», «f_t-era-s137-hdsa», «f_t-era-sch1A-hospitals», «f_t-era-s150A-legal», «f_t-ecr-r69-ca», «f_t-ecr-r32-dcr», «f_t-ecr-r27-ttpa», «f_t-era-s13-is1908», «f_t-siwa-s82-is1908», «f_t-mwa-s9-apprent»]
+def «f_d6df90dbe519» : Fault where
+  id := "d6df90dbe519"
+  kind := .wrongWord
+  basis := .reading
+  citation := "ECR r 31B(1)(e)"
+  words := "there in nothing in the convention’s provisions"
+  explanation := "\"in\" is plainly a slip for \"is\"; as printed the paragraph has no verb. The meaning (nothing in the convention prevents the plaintiff using it) is clear."
+
+def «f_e784d854db51» : Fault where
+  id := "e784d854db51"
+  kind := .wrongReference
+  basis := .reading
+  citation := "ECR r 34(2)"
+  words := "A summons issued under subclause (1) is served"
+  explanation := "Subclause (1) does not issue summonses; it says who must serve a summons issued under clause 6 of Schedule 3 of the Act. Summonses are issued under ERA sch 3 cl 6 (and r 33), so the reference cites a provision about service, not issue; the meaning (the summons mentioned in subclause (1)) is clear."
+
+def «f_a8a77e54741d» : Fault where
+  id := "a8a77e54741d"
+  kind := .wrongWord
+  basis := .reading
+  citation := "ECR sch 1 form 4"
+  words := "This statement of defence is filed by , on behalf of the above-named plaintiff"
+  explanation := "Form 4 is the statement of defence (r 20), filed by or for the defendant; the alternative filing line says it is filed on behalf of the plaintiff. The parallel lines in every other form name the party filing the document, so 'plaintiff' is plainly a slip for 'defendant'."
+
+def «f_14a065f51c0c» : Fault where
+  id := "14a065f51c0c"
+  kind := .wrongWord
+  basis := .reading
+  citation := "ECR sch 1 form 12"
+  words := "To the Registrar of the Employment Court And to to the above-named defendant Issues [Describe from the defendant’s perspective"
+  explanation := "Form 12 is the defendant's management memorandum (r 58(2)), signed by counsel for the defendant and served on the plaintiff (r 58(3)), yet it is addressed to 'the above-named defendant', i.e. to its own author. It was evidently copied from form 11 (plaintiff's memorandum) without changing the addressee."
+
+def «f_51911fa9ee4c» : Fault where
+  id := "51911fa9ee4c"
+  kind := .extraWord
+  basis := .reading
+  citation := "ECR sch 1 forms 11, 12 and 13"
+  words := "And to to"
+  explanation := "The address lines of forms 11 and 12 ('And to to the above-named defendant') and form 13 ('And to to the Registrar of the Employment Court') repeat 'to'; every other form reads 'And to the ...'. Counter-reading considered: a rendering artefact, but the repetition appears identically in the full text in three places."
+
+def «f_60699aa50dbd» : Fault where
+  id := "60699aa50dbd"
+  kind := .wrongWord
+  basis := .reading
+  citation := "ECR sch 1 form 9"
+  words := "To the above-named plaintiff (or respondent)"
+  explanation := "The application for a verification order is made by one party against the opposing party, and the form itself frames the alternatives as plaintiff/defendant ('I am the above-named defendant (or plaintiff)'; 'requiring the above-named plaintiff (or defendant)'). The addressee's alternative 'respondent' is a slip for 'defendant'."
+
+def «f_623cad7a7e83» : Fault where
+  id := "623cad7a7e83"
+  kind := .figureSlip
+  basis := .reading
+  citation := "ECR sch 1 form 16"
+  words := "*who was born on the day of 20,"
+  explanation := "The charging document's date-of-birth blank pre-prints the century as '20', so a defendant born before 2000 (almost every adult defendant) cannot be described without altering the form; the '20' prefix suits the date of the alleged offence and the dating line, not a date of birth. Counter-reading: the asterisk marks the item as optional and cl 1(3) saves an incorrect date of birth, but the printed figure is still wrong for its purpose."
+
+def «f_cd5cc3782bce» : Fault where
+  id := "cd5cc3782bce"
+  kind := .missingWord
+  basis := .reading
+  citation := "ECR sch 1 form 1AA"
+  words := "30 (or the appropriate number if the court has given an extension for an overseas party) days after the date on which you were served this statement of claim"
+  explanation := "The notice to the defendant in form 1AA gives 30 (or 50) 'days' to file a statement of defence, while r 19(2)(a) and r 31E(2) give 30 and 50 'clear days' (forms 1 and 2 correctly say 'clear days'); the form therefore states a shorter period than the regulations allow. Form 2C's '30 (or 50 ...) days' has the same discrepancy. Counter-reading: following the form only makes a defendant file earlier, so the harm is limited."
+
+def «f_ec0ae1b037c7» : Fault where
+  id := "ec0ae1b037c7"
+  kind := .contradiction
+  basis := .reading
+  citation := "ERIN sch 1"
+  words := "Under section 235E of the Employment Relations Act 2000, the maximum aggregate infringement fees you are liable to pay in a 3-month period is $20,000"
+  explanation := "The form states without qualification that the $20,000 3-month aggregate cap applies to the infringement fees on this notice, but ERA s 235E(2) limits the cap to offences under paragraph (a) or (b) of the definition in s 235A; offences under paragraph (c) (failure to comply with a s 229(1)(d) requirement within the s 229(2A) period) are outside it, so an employer served for a para (c) offence is told of a cap that does not apply. Possible counter-reading: the statement is explanatory text in a form rather than an operative rule, but it is a prescribed statement that misstates the law."
+
+def «f_c2950c79a29c» : Fault where
+  id := "c2950c79a29c"
+  kind := .contradiction
+  basis := .reading
+  citation := "ERIN sch 2"
+  words := "Under section 235E of the Employment Relations Act 2000, the maximum aggregate infringement fees you are liable to pay in a 3-month period is $20,000"
+  explanation := "The form states without qualification that the $20,000 3-month aggregate cap applies to the infringement fees on the reminder notice, but ERA s 235E(2) limits the cap to offences under paragraph (a) or (b) of the definition in s 235A; offences under paragraph (c) (failure to comply with a s 229(1)(d) requirement within the s 229(2A) period) are outside it, so an employer served for a para (c) offence is told of a cap that does not apply. Possible counter-reading: the statement is explanatory text in a form rather than an operative rule, but it is a prescribed statement that misstates the law."
+
+def «f_9bb46adaebf1» : Fault where
+  id := "9bb46adaebf1"
+  kind := .wrongReference
+  basis := .reading
+  citation := "EPA s 2(1) (definition of agreement)"
+  words := "agreement means any agreement specified in paragraph (d) or paragraph (e) of the definition of the term instrument"
+  explanation := "The definition depends on paragraphs (d) and (e) of a definition of 'instrument', but s 2(1) no longer contains any definition of 'instrument' (it was repealed), so the cross-reference points at nothing and the defined term has no content. The bare term 'agreement' is not otherwise used in a sense relying on this definition, so the definition is a dead remnant of the pre-2000 regime."
+
+def «f_faa7b8e0c731» : Fault where
+  id := "faa7b8e0c731"
+  kind := .impossibleRule
+  basis := .reading
+  citation := "EPA s 13PB(6)(c)(i)"
+  words := "60 working days after the date on which the employer’s decision is reversed less the number of working days between the date on which the claim was received and the date on which the employer gave the notice under subsection (4)"
+  explanation := "Under ss 13PA(2)(b) and 13R an employer may lawfully give the s 13PB(4) notice more than 60 working days after receiving the claim (during a 13R extension). In that case the formula yields a deadline that falls before the reversal date, so on reversal the employer is already out of time and deemed under s 13Q(4) to accept merit; even the catch-up extension in para (e)(ii)/(g), limited to 'the period that was remaining of the existing extension', only brings the deadline back to the reversal date at most, so the employer never gets the unused time the scheme plainly intends to restore. The same formula is repeated in s 13ZZAA(2)(d)(i)."
+
+def «f_01c36a75192e» : Fault where
+  id := "01c36a75192e"
+  kind := .contradiction
+  basis := .reading
+  citation := "EPA s 13ZZ(2)(c)"
+  words := "the day before the date on which the union proposes to file the application for a determination is the final date on which the employee may opt out under section 13Y"
+  explanation := "Section 13Y(2) requires an opt-out notice to be given before the earlier of (a) the final voting date and (b) \"the day before the date on which the claimant applies\" for a 13ZY(1)(i) determination, so the last permitted day is two days before filing; s 13ZZ(2)(c) requires the union to tell employees that the day before filing is itself the final opt-out date. An employee who relies on the mandated notice and opts out on that day is out of time under s 13Y(2)."
+
+def «f_5a90e0e958d1» : Fault where
+  id := "5a90e0e958d1"
+  kind := .contradiction
+  basis := .reading
+  citation := "EPA s 13ZF(4)(c)(vi)"
+  words := "that the final date by which their vote must be cast is also the final date on which employees who are not members of the union may opt out under section 13Y"
+  explanation := "Section 13Y(2) requires an opt-out notice to be given before (not on) the final date for voting, but the voting process must tell employees that the final voting date is itself the final date on which they may opt out. A non-member who opts out on the final voting date as the mandated notice says they may is out of time under s 13Y(2)(a)."
+
+def «f_a345cf8e435a» : Fault where
+  id := "a345cf8e435a"
+  kind := .contradiction
+  basis := .reading
+  citation := "EPA s 18A(1)"
+  words := "An Inspector and the employee concerned are the only persons who may bring an action in the Authority against an employer to recover a penalty under section 18."
+  explanation := "Section 18(4)(b) lets any person in relation to whom an employer breached the s 13C good-faith duty (e.g. a claimant union, or a co-employer party) bring a penalty action, but s 18A(1) says only an Inspector and the employee concerned may bring any s 18 penalty action against an employer; for a union claimant the two cannot both be followed. Possible counter-reading: s 18(4)(b) as the later, specific provision impliedly displaces s 18A(1), but neither is expressed to be subject to the other."
+
+def «f_d42f8cf9e29f» : Fault where
+  id := "d42f8cf9e29f"
+  kind := .wrongWord
+  basis := .reading
+  citation := "EPA s 13ZF(4)(c)(v)"
+  words := "the employee’s employment contract will be varied"
+  explanation := "The Act (and the ERA it adopts) uses the defined term \"employment agreement\", and s 13ZM(2) varies the employment agreement; \"employment contract\" is the superseded Employment Contracts Act 1991 term and is not defined here. The parallel notice in s 13ZZ(2)(b)(ii) correctly says \"employment agreement will be varied\"."
+
+def «f_866714a147de» : Fault where
+  id := "866714a147de"
+  kind := .wrongWord
+  basis := .reading
+  citation := "EPA sch 1 cl 1(1) (definition of existing unlawful discrimination claim, para (a))"
+  words := "under section 2A of the principal Act"
+  explanation := "Schedule 1 is part of the Equal Pay Act 1972 itself, where \"the principal Act\" is undefined; the phrase is carried over from the amending Act and plainly means this Act (s 2A of the Equal Pay Act 1972). Everywhere else the schedule says \"this Act\"."
+
+def «f_72b9276bab47» : Fault where
+  id := "72b9276bab47"
+  kind := .wrongReference
+  basis := .reading
+  citation := "ERA s 59C(7)"
+  words := "Subsection (4) does not limit the matters that may be taken into account"
+  explanation := "Subsection (7) is about the list of 'matters that may be taken into account', which is subsection (6), not subsection (4) (which states when a breach occurs and lists no matters). The parallel provision ERA s 59B(7) correctly reads 'Subsection (6) does not limit the matters ...'."
+
+def «f_7fad494c2379» : Fault where
+  id := "7fad494c2379"
+  kind := .wrongWord
+  basis := .reading
+  citation := "ERA s 69N(1)(c)"
+  words := "does not provide for redundancy entitlements for those reasons or in those circumstances; or"
+  explanation := "Joined by \"or\", paragraph (c) is met whenever the agreement either fails to provide entitlements or fails to expressly exclude them, which is almost always: an agreement that expressly excludes transfer-related redundancy entitlements still satisfies (i), and one that already provides them satisfies (ii), so subs (2)-(3) give an entitlement and a duty to bargain in exactly the cases the agreement has settled. The object in s 69A(3)(b)(i) (\"subject to their employment agreements\") shows the conditions are meant to be cumulative."
+
+def «f_c65e736ca358» : Fault where
+  id := "c65e736ca358"
+  kind := .staleName
+  basis := .reading
+  citation := "ERA s 69OB(1) (definition of employee transfer costs information, paragraph (a))"
+  words := "and the new employer were not an exempt employer"
+  explanation := "The term \"exempt employer\" is not defined or used anywhere else in the Act: the exemption of small and medium employers from subpart 1 of Part 6A was repealed (with the related s 69OC(2A), (3A), (3B), (5) and (7), shown as repealed), so the qualification names a category that no longer exists and cannot be applied."
+
+def «f_88085be4a48c» : Fault where
+  id := "88085be4a48c"
+  kind := .wrongWord
+  basis := .reading
+  citation := "ERA s 110A(2)"
+  words := "For the purposes of subsection (1), conduct described in that section is engaged in"
+  explanation := "The conduct is described in subsection (1) of s 110A, which the same sentence has just named; \"that section\" should be \"that subsection\". The parallel provision s 110AB(2) uses \"that subsection\"."
+
+def «f_10536af24d60» : Fault where
+  id := "10536af24d60"
+  kind := .wrongReference
+  basis := .reading
+  citation := "ERA s 115(d)"
+  words := "the obligation under section 120(1) to provide a statement of reasons for dismissal"
+  explanation := "Section 120(1) only gives the employee a right to request a statement; the employer's obligation to provide it is imposed by s 120(2). A possible counter-reading is that the obligation is triggered by a request under s 120(1), but the duty itself sits in s 120(2)."
+
+def «f_455ba9d34f7f» : Fault where
+  id := "455ba9d34f7f"
+  kind := .missingWord
+  basis := .reading
+  citation := "ERA s 113B(3)"
+  words := "c is the average ordinary weekly earnings for the year of last increase"
+  explanation := "Subsection (2) and the definition of b both compare first-quarter figures, but c refers to earnings \"for the year of last increase\" without \"the first quarter of\", which could be read as an annual figure and gives a different percentage. The comparison in subsection (2) shows the first-quarter figure is meant; a reader could resolve it from context, which is why this is not a logic fault."
+
+def «f_2aabece7162a» : Fault where
+  id := "2aabece7162a"
+  kind := .gap
+  basis := .reading
+  citation := "ERA s 128(2)"
+  words := "the Authority must, whether or not it provides for any of the other remedies"
+  explanation := "Subsection (1) applies the section where either the Authority or the court determines a grievance and lost remuneration, but the mandatory order in (2) and the discretion in (3) are given only to \"the Authority\", so where the court determines the grievance (e.g. on removal under s 178) neither the duty nor the power is conferred on it. A counter-reading is that on a de novo challenge the court stands in the Authority's place, but that does not cover removal and does not explain the reference to the court in (1)."
+
+def «f_3702b8c6b4d5» : Fault where
+  id := "3702b8c6b4d5"
+  kind := .punctuation
+  basis := .reading
+  citation := "ERA s 137(1)(b)"
+  words := "by the Authority or a member or officer of the Authority."
+  explanation := "Paragraph (b) ends with a full stop although paragraph (c) follows as a further alternative under the same lead-in, so (c) seems cut off from the sentence; (b) should end with \"; or\"."
+
+def «f_eb3590f01762» : Fault where
+  id := "eb3590f01762"
+  kind := .wrongWord
+  basis := .reading
+  citation := "ERA s 131(1)(b)"
+  words := "any payments of any such wages or other money has been made"
+  explanation := "The plural subject \"payments\" does not agree with the singular verb \"has\"; either \"payment\" or \"have\" is meant. The meaning is still clear."
+
+def «f_e2026180a454» : Fault where
+  id := "e2026180a454"
+  kind := .wrongWord
+  basis := .reading
+  citation := "ERA s 161(1)(h)"
+  words := "whether the constitution of a union, or of an incorporated society that wishes to register as a union, comply with"
+  explanation := "The subject is the singular \"the constitution\" (of a union or of a society), so the verb should be \"complies\"; \"comply\" is the wrong form. The meaning is still clear."
+
+def «f_4d5fd5d6fd83» : Fault where
+  id := "4d5fd5d6fd83"
+  kind := .wrongReference
+  basis := .reading
+  citation := "ERA s 207(4B)"
+  words := "Subsection (1) does not apply to a compulsory employer contribution"
+  explanation := "Subsection (1) is the Governor-General's power to appoint acting Judges and has nothing to do with employer contributions; the exception for a KiwiSaver compulsory employer contribution can only be meant to qualify the bar on paying a superannuation subsidy in subsection (4A)."
+
+def «f_909ef5a25bf8» : Fault where
+  id := "909ef5a25bf8"
+  kind := .missingWord
+  basis := .reading
+  citation := "ERA s 217(1)"
+  words := "Any person who has been convicted of an offence against this Act, and any person against whom an order"
+  explanation := "Subsection (1) gives a right of appeal both to a person convicted of an offence and to a person against whom an order is made, but the operative words allow an appeal only \"against the order\", so a convicted person is given no words under which to appeal the conviction or sentence; subsection (2) confirms that (1) is meant to cover offence convictions. Counter-reading: \"the order\" might be read loosely to include a conviction and sentence."
+
+def «f_02def7667066» : Fault where
+  id := "02def7667066"
+  kind := .wrongWord
+  basis := .reading
+  citation := "ERA s 182(3)(b)"
+  words := "the person seeking the election is not seeking a hearing de novo"
+  explanation := "A party makes an election under s 179; it does not seek one. Everywhere else (ss 179(3)(b), 179(4), 181(1), 182(1), 182(2)(b)) the phrase is \"the person/party making the election\"; the meaning is clear."
+
+def «f_ea4b1de57323» : Fault where
+  id := "ea4b1de57323"
+  kind := .wrongWord
+  basis := .reading
+  citation := "ERA s 214(1)"
+  words := "a collective employment agreement"
+  explanation := "The Act defines and uses \"collective agreement\"; \"collective employment agreement\" is not a term the Act uses anywhere else (it blends the Act's term with the Employment Contracts Act 1991's \"collective employment contract\"). The meaning is clear."
+
+def «f_79c59cea492a» : Fault where
+  id := "79c59cea492a"
+  kind := .wrongWord
+  basis := .reading
+  citation := "ERA s 214A(1)"
+  words := "a collective employment agreement"
+  explanation := "Same slip as s 214(1): the Act's defined term is \"collective agreement\"; \"collective employment agreement\" is undefined and used nowhere else. The meaning is clear."
+
+def «f_a4f525ced9c2» : Fault where
+  id := "a4f525ced9c2"
+  kind := .extraWord
+  basis := .reading
+  citation := "ERA s 201(2)"
+  words := "If 2 or more of them are both appointed on the same day"
+  explanation := "\"Both\" can refer only to two persons, but the subsection covers \"2 or more\" Judges appointed on the same day; the word is left over from an earlier two-person wording. The meaning is clear."
+
+def «f_12c842fbfd17» : Fault where
+  id := "12c842fbfd17"
+  kind := .extraWord
+  basis := .reading
+  citation := "ERA s 222D(1)"
+  words := "at least 2 or more of the proceedings"
+  explanation := "\"At least 2\" and \"2 or more\" say the same thing; the doubled expression is redundant, as the parallel subsection (2) (\"at least 2 proceedings\") shows. The meaning is clear."
+
+def «f_6c301a8d1e43» : Fault where
+  id := "6c301a8d1e43"
+  kind := .wrongWord
+  basis := .reading
+  citation := "ERA s 251(3)"
+  words := "the Chief of the Employment Authority"
+  explanation := "There is no 'Employment Authority'; the body is the Employment Relations Authority and its head is defined and referred to everywhere else, including s 251(2) one subsection earlier, as 'the Chief of the Authority'. The meaning is clear but the office is misnamed."
+
+def «f_0d26e8210751» : Fault where
+  id := "0d26e8210751"
+  kind := .punctuation
+  basis := .reading
+  citation := "ERA sch 1AA cl 13"
+  words := "section 67A (as it was immediately before it was replaced by section 36) of the 2018 Act"
+  explanation := "The closing bracket is misplaced, so the words literally refer to 'section 67A ... of the 2018 Act' (the amending Act has no relevant s 67A) and leave 'section 36' without an Act; the intended reference is s 67A of this Act as it was before replacement by s 36 of the 2018 Act, as the clause's other references ('sections 36 and 37 of the 2018 Act') show."
+
+def «f_1419419aca51» : Fault where
+  id := "1419419aca51"
+  kind := .missingWord
+  basis := .reading
+  citation := "ERA sch 1AA cl 16"
+  words := "came to the notice of the employee, whichever is later, after the commencement"
+  explanation := "The conditional clause 'if the date on which the action ... occurred or came to the notice of the employee, whichever is later, after the commencement' has no verb; 'is' is missing before 'after'. The meaning is clear."
+
+def «f_2591feb71333» : Fault where
+  id := "2591feb71333"
+  kind := .wrongWord
+  basis := .reading
+  citation := "ERA sch 3 cl 15(2)"
+  words := "against the party bringing the matter or defence before the Authority"
+  explanation := "Clause 15 is the Employment Court's power to dismiss a frivolous or vexatious matter or defence in proceedings before the court, but subclause (2) aims the costs order at the party who brought it 'before the Authority'. The words were evidently carried over from the Authority's parallel power in sch 2 cl 12A; in a challenge the party bringing the matter or defence before the court need not be the party who brought anything before the Authority, so the words misidentify the party liable."
+
+def «f_a3b37659cfc5» : Fault where
+  id := "a3b37659cfc5"
+  kind := .wrongWord
+  basis := .reading
+  citation := "ERA sch 3 cl 6(4)"
+  words := "The power to issue a summons under this section"
+  explanation := "The provision is a clause of Schedule 3, not a section; the power to issue a summons is in this clause (cl 6(1)), as the parallel Authority provision (sch 2 cl 5(3)) correctly says, and sch 3 cl 7(3) itself refers to 'subclause (4) of that clause'."
+
+def «f_370054e1362f» : Fault where
+  id := "370054e1362f"
+  kind := .wrongWord
+  basis := .reading
+  citation := "ERA sch 1B cl 20(2)"
+  words := "are entitled to be employed by the other employer"
+  explanation := "Within clause 20, 'the other employer' is the outgoing provider (subcl (1)(a) 'another employer', (1)(b) 'the other employer'), i.e. the very employer whose employees subclause (2) is about; the entitlement plainly meant is to be employed by the incoming 'new employer' of subcl (1)(c), on the terms applying before the old arrangement ended. Possible counter-reading: 'the other employer' read loosely as 'the employer other than the one in (1)(b)', but that clashes with the clause's own use of the same phrase in (1)(b)."
+
+def «f_1bf179d28c0b» : Fault where
+  id := "1bf179d28c0b"
+  kind := .extraWord
+  basis := .reading
+  citation := "ERAR sch 1 form 4"
+  words := "whether the third party was notified within the relevant 90-day notification period (see section 115A(6) of the Employment Relations Act 2000)"
+  explanation := "Section 115A(6) no longer defines a '90-day' notification period for employees: the relevant notification period is the applicable employee notification period, which under s 114(7)(a) is 12 months for a sexual harassment grievance under s 103(1)(d). The form still calls the period cited in s 115A(6) the 'relevant 90-day notification period', which misstates the period for an employee's notification in that case."
+
+def «f_361643bbfa99» : Fault where
+  id := "361643bbfa99"
+  kind := .wrongWord
+  basis := .reading
+  citation := "ERAR sch 1 form 5"
+  words := "I attach the following documents that I think are relevant to the problem or matter: [list all the documents that you wish to rely on or refer to in making this application and attach them to this application]. This statement in reply is lodged by"
+  explanation := "Form 5 is the controlling third party's statement in reply, not an application, but its instruction on attaching documents (copied from form 4) tells the third party to list documents relied on 'in making this application' and attach them 'to this application'. The meaning is still clear from context."
+
+def «f_30c69b807ea4» : Fault where
+  id := "30c69b807ea4"
+  kind := .staleName
+  basis := .reading
+  citation := "ERAR r 26(3)"
+  words := "may be filed in any District Court"
+  explanation := "Since the District Court Act 2016 there is a single District Court, and the Act itself (s 141(1)) now says 'the District Court'; 'any District Court' and 'a District Court' assume the former plural District Courts. Possible counter-reading: a general deeming provision in the District Court Act 2016 reads such references as to the District Court, so the meaning is saved, but the name is still stale."
+
+def «f_ab05552a9f17» : Fault where
+  id := "ab05552a9f17"
+  kind := .staleName
+  basis := .reading
+  citation := "ERPM sch form 4"
+  words := "(or, for the purposes of paragraph (6), before a District Court)"
+  explanation := "The form restates s 225(4)(b), which since the District Court Act 2016 refers to 'the District Court' (a single court); the form still speaks of 'a District Court' as if there were several. Possible counter-reading: a deeming provision in the District Court Act 2016 reads 'a District Court' as the District Court, so the meaning survives."
+
+def «f_32f6bccb677b» : Fault where
+  id := "32f6bccb677b"
+  kind := .missingWord
+  basis := .reading
+  citation := "ERPM sch form 1"
+  words := "Accompanying this application are— a copy of the society's certificate of incorporation under the Incorporated Societies Act 1908 or the Incorporated Societies Act 2022; and society’s rules or constitution as registered"
+  explanation := "Paragraph (b) of the list of documents accompanying the application lacks 'a copy of the' (cf. paragraph (a) and ERA s 13(2)(b), which requires a copy of the constitution), so it reads 'are— ... and society's rules or constitution'. Possible counter-reading: the omission may be a rendering artefact of the packet, though the full text shows the same words."
+
+def «f_4bfb1e809d15» : Fault where
+  id := "4bfb1e809d15"
+  kind := .extraWord
+  basis := .reading
+  citation := "HA s 47(a)"
+  words := "falls on a day on which, but for it being a public holiday, would otherwise be a working day"
+  explanation := "'on which' leaves the relative clause without a subject ('a day on which ... would otherwise be a working day'); the parallel provisions (ss 48(2), 49, 56(1)(a)) say 'falls on a day that would otherwise be a working day'. Meaning is clear."
+
+def «f_a50c731b2807» : Fault where
+  id := "a50c731b2807"
+  kind := .gap
+  basis := .reading
+  citation := "HA s 52(1)"
+  words := "entered into after 1 April 2004"
+  explanation := "Sections 52 and 53 are meant to split all employment agreements into new (s 52) and existing (s 53) ones, each of which must confirm the s 50 right, but an agreement entered into on 1 April 2004 itself is neither 'before' nor 'after' that date and so is caught by neither duty. Possible counter-reading: a court might read 'after' as 'on or after', but nothing in the Act or the Legislation Act 2019 says so."
+
+def «f_2e85259edd10» : Fault where
+  id := "2e85259edd10"
+  kind := .staleName
+  basis := .reading
+  citation := "MWA s 5(1)"
+  words := "The Minister of Labour shall"
+  explanation := "The annual review duty is placed on the \"Minister of Labour\", a portfolio that no longer exists under that name; the responsible office is now the Minister for Workplace Relations and Safety, as the current Minimum Wage Order itself records when it recites compliance with s 5(2). The section plainly means today's responsible Minister."
+
+def «f_5b75086de340» : Fault where
+  id := "5b75086de340"
+  kind := .contradiction
+  basis := .reading
+  citation := "PLEPA s 27(3) (definition of applicable end date)"
+  words := "if the employee, or the employee’s spouse or partner, qualifies for extended leave under section 23(1)(b)(i)"
+  explanation := "Section 26(2)(c) expressly provides for a couple where one partner meets the 12-month test and the other meets only the 6-month test. In that case both limbs of the definition apply to each of them, giving two different end dates: 6 months or 12 months. If limb (a) governs, the 12-month partner must finish all extended leave by the time the child is 6 months old, and s 27(6) makes that cut-off override everything else. That defeats the 52-week combined entitlement in s 26(2)(c). Counter-reading: limb (b) could be taken to prevail whenever either partner meets the 12-month test, but nothing in the text says so."
+
+def «f_323680fa872e» : Fault where
+  id := "323680fa872e"
+  kind := .gap
+  basis := .reading
+  citation := "PLEPA s 72C(1)(a)"
+  words := "the date when the spouse or partner becomes sole guardian, as the case may be"
+  explanation := "Section 72C fixes the date of succession for the two succession events in s 72B, but the second event in s 72B(1)(b) and (2)(b) is now taking permanent primary responsibility for the child, not becoming sole guardian. A spouse or partner can take permanent primary responsibility without becoming sole guardian (the other parent usually stays a guardian), so for that case s 72C(1)(a) gives no date of succession, and 'as the case may be' cannot match the two events."
+
+def «f_7ec0741134bc» : Fault where
+  id := "7ec0741134bc"
+  kind := .wrongWord
+  basis := .reading
+  citation := "PLEPA s 70A(1)(b)"
+  words := "an employee’s ordinary pay or average weekly income from work for the purpose of section 71M(1)"
+  explanation := "Section 71M(1) uses the defined term 'ordinary weekly pay' (s 71C), not 'ordinary pay', which the Act does not define. The Labour Inspector's determination is plainly meant to settle the s 71M(1) figure. A possible counter-reading is that 'ordinary pay' is a loose shorthand, but it does not match the defined term the cross-referenced provision uses."
+
+def «f_799fe3779a3c» : Fault where
+  id := "799fe3779a3c"
+  kind := .wrongWord
+  basis := .reading
+  citation := "PLEPA s 71ZA(3)"
+  words := "Clauses 2 and 3 of Schedule 6 of the Public Service Act 2020 applies"
+  explanation := "The plural subject 'Clauses 2 and 3' takes a singular verb 'applies'. This is a grammatical slip and the meaning is clear."
+
+def «f_4a37397f1192» : Fault where
+  id := "4a37397f1192"
+  kind := .staleName
+  basis := .reading
+  citation := "PLER r 6(2)(b)"
+  words := "the custody of the chief executive of the Ministry of Social Development"
+  explanation := "Custody orders under the Oranga Tamariki Act 1989 vest a child in the custody of the chief executive of the department administering that Act, which since 1 April 2017 is Oranga Tamariki—Ministry for Children, not the Ministry of Social Development. The Act name was updated but the chief executive was not, so the provision names an office that no longer holds that custody."
+
+def «f_065e4a9ffb1c» : Fault where
+  id := "065e4a9ffb1c"
+  kind := .staleName
+  basis := .reading
+  citation := "PLER r 10(3)(b)"
+  words := "the custody of the chief executive of the Ministry of Social Development"
+  explanation := "Same as r 6(2)(b): since 1 April 2017 custody orders under the Oranga Tamariki Act 1989 place children in the custody of the chief executive of Oranga Tamariki—Ministry for Children, so the evidence letter cannot come from the chief executive of the Ministry of Social Development as named."
+
+def «f_735c264c6fbc» : Fault where
+  id := "735c264c6fbc"
+  kind := .staleName
+  basis := .reading
+  citation := "PLER sch 2 form 1"
+  words := "a letter from the chief executive of the Ministry of Social Development"
+  explanation := "Form 1's lead-in repeats the stale office: the chief executive who holds custody under the Oranga Tamariki Act 1989 is, since 1 April 2017, the chief executive of Oranga Tamariki—Ministry for Children."
+
+def «f_e98a8be398a5» : Fault where
+  id := "e98a8be398a5"
+  kind := .contradiction
+  basis := .reading
+  citation := "PLER sch 2 form 3"
+  words := "if paragraph (a) does not apply, no earlier than the date on which the employee first becomes the primary carer in respect of the child"
+  explanation := "The prescribed information sheet tells non-birth primary carers their leave may begin no earlier than the date they become primary carer, but s 11(b) of the Act lets them start it up to 6 weeks before that date (on 21 days' notice under s 37). The form, which employers must give under s 36, therefore misstates the entitlement; the Act would prevail, but the prescribed text is wrong (counter-reading: the form is explanatory only)."
+
+def «f_22c61c860b76» : Fault where
+  id := "22c61c860b76"
+  kind := .wrongWord
+  basis := .reading
+  citation := "PLER sch 2 form 3"
+  words := "the biological mother should begin her maternity leave on that date"
+  explanation := "The Act no longer has \"maternity leave\"; the leave started early on a certificate is primary carer leave (s 13), and the same form elsewhere calls it primary carer leave. The meaning is clear but the term is obsolete."
+
+def «f_34340d64eecd» : Fault where
+  id := "34340d64eecd"
+  kind := .gap
+  basis := .reading
+  citation := "SIWA sch 4 cl 1(b)"
+  words := "1 engager or 1 engager organisation, or more than 1 engager organisation acting jointly (the engager party)"
+  explanation := "Final offer arbitration under Schedule 4 is the mandatory way to fix disputed terms in enterprise contracts too (ss 74(2), 75(2)), and an enterprise contract may be bargained by more than 1 engager, each of whom remains the party even if an engager organisation acts as agent (s 59(2)). Clause 1(b) provides for 1 engager, or 1 or more engager organisations, but not for 2 or more engagers acting jointly, so a multi-engager enterprise bargaining dispute has no lawful engager party. Possible counter-reading: the engagers could act through an engager organisation, but s 59(2) says that organisation is not the party."
+
+def «f_9bd5df50b658» : Fault where
+  id := "9bd5df50b658"
+  kind := .wrongWord
+  basis := .reading
+  citation := "SIWA s 96(3)"
+  words := "comprises screen workers to whom an existing occupational contract applies"
+  explanation := "\"screen workers\" is not a term the Act uses or defines; everywhere else (including s 96(2) immediately before) the defined term is \"screen production workers\". The meaning is clear but the wrong term is used."
+
+def «f_8b05d2192d2f» : Fault where
+  id := "8b05d2192d2f"
+  kind := .wrongReference
+  basis := .reading
+  citation := "VEPA s 12(4)"
+  words := "Every determination by a person appointed under subsection (1) shall be final."
+  explanation := "Subsection (1) appoints no one; it lets an employer apply to a person appointed under subsection (2), and subsection (2) is the appointing power. The finality rule therefore points at the wrong subsection for the source of the appointment."
+
+def «f_8e4869120233» : Fault where
+  id := "8e4869120233"
+  kind := .missingWord
+  basis := .reading
+  citation := "VEPA s 14ZM(6)(b)"
+  words := "subject to such terms, if any, as the Employment Court, in the circumstances of each case, thinks fit."
+  explanation := "The lead-in gives the power to grant relief to both the Authority and the Court, but paragraph (b) lets only the Employment Court set the terms, so when the Authority grants relief the terms are those the Court (which is not seized of the matter) thinks fit. Subsections (3) to (6)(a) consistently name both bodies, showing the omission is a slip."
+
+def «f_77d0f2b861ed» : Fault where
+  id := "77d0f2b861ed"
+  kind := .contradiction
+  basis := .reading
+  citation := "VEPA s 14Z(b)(ii)"
+  words := "during the period of 26 weeks beginning with the day on which any period of the employee's volunteers leave ended"
+  explanation := "Section 14Z makes the s 14ZB defence available for terminations in a 26-week window starting on the day leave ended, while s 14ZB itself defines the same post-leave window as starting the day after, so the two windows differ by a day at each end and a termination on the last day of the s 14ZB window falls outside s 14Z. Counter-reading: s 14ZB may be read as a self-standing defence not gated by s 14Z, which would leave only an inconsistency in defining the same period."
+
+def «f_e0a633e60f34» : Fault where
+  id := "e0a633e60f34"
+  kind := .wrongReference
+  basis := .reading
+  citation := "WPA s 6(1) (definition of recoverable period)(c)"
+  words := "been locked out (within the meaning of that subsection)"
+  explanation := "\"that subsection\" has no antecedent: paragraph (b) cites section 81 of the ERA (a whole section, not a subsection), and s 81 defines only \"strike\". Lockout is defined in ERA s 82, so the cross-reference cannot be the one meant and leaves 'locked out' pointing at a provision that does not define it."
+
+def «f_1063cbb5e893» : Fault where
+  id := "1063cbb5e893"
+  kind := .staleName
+  basis := .reading
+  citation := "WPA s 18(1)"
+  words := "This Act shall be administered in the Department of Labour."
+  explanation := "The Department of Labour was disestablished in 2012 and its functions moved to the Ministry of Business, Innovation, and Employment; the section names as current a department that no longer exists. Other employment Acts (e.g. PLEPA s 2, ERA) use the generic \"the department ... for the time being responsible for the administration of this Act\"."
+
+def «f_bfe73209733c» : Fault where
+  id := "bfe73209733c"
+  kind := .staleName
+  basis := .reading
+  citation := "WPA s 2 (definition of financial institution)"
+  words := "includes the Post Office Savings Bank"
+  explanation := "The Post Office Savings Bank ceased to exist in 1987 when its business passed to Post Office Bank Ltd (PostBank, later absorbed by ANZ); the definition names it as a current institution. Possible counter-reading: the words are merely a harmless historical inclusion, but they are worded as live and refer to no existing body."
+
+def «f_6445c9f196d4» : Fault where
+  id := "6445c9f196d4"
+  kind := .wrongWord
+  basis := .reading
+  citation := "SIWR r 7(1)"
+  words := "Registrar of Screen Industry Workers"
+  explanation := "No office called the \"Registrar of Screen Industry Workers\" exists; the Act (s 94, and s 85 which r 7(1) cites, via the definition of Registrar) and r 3(1), r 5(3) and r 6(1) of these regulations all name the Registrar of Screen Industry Organisations, plainly the officer meant."
+
+def all : List Fault := [«f_0f4bac060249», «f_003ba5519070», «f_4865e2e1dd58», «f_0347bb6ca7f5», «f_dffe3565a5f9», «f_af696f3bf6eb», «f_4d9e16b2e690», «f_bcd001335846», «f_adcb3605d72e», «f_t-era-s137-fire», «f_t-era-s137-hdsa», «f_t-era-sch1A-hospitals», «f_t-era-s150A-legal», «f_t-ecr-r69-ca», «f_t-ecr-r32-dcr», «f_t-ecr-r27-ttpa», «f_t-era-s13-is1908», «f_t-siwa-s82-is1908», «f_t-mwa-s9-apprent», «f_d6df90dbe519», «f_e784d854db51», «f_a8a77e54741d», «f_14a065f51c0c», «f_51911fa9ee4c», «f_60699aa50dbd», «f_623cad7a7e83», «f_cd5cc3782bce», «f_ec0ae1b037c7», «f_c2950c79a29c», «f_9bb46adaebf1», «f_faa7b8e0c731», «f_01c36a75192e», «f_5a90e0e958d1», «f_a345cf8e435a», «f_d42f8cf9e29f», «f_866714a147de», «f_72b9276bab47», «f_7fad494c2379», «f_c65e736ca358», «f_88085be4a48c», «f_10536af24d60», «f_455ba9d34f7f», «f_2aabece7162a», «f_3702b8c6b4d5», «f_eb3590f01762», «f_e2026180a454», «f_4d5fd5d6fd83», «f_909ef5a25bf8», «f_02def7667066», «f_ea4b1de57323», «f_79c59cea492a», «f_a4f525ced9c2», «f_12c842fbfd17», «f_6c301a8d1e43», «f_0d26e8210751», «f_1419419aca51», «f_2591feb71333», «f_a3b37659cfc5», «f_370054e1362f», «f_1bf179d28c0b», «f_361643bbfa99», «f_30c69b807ea4», «f_ab05552a9f17», «f_32f6bccb677b», «f_4bfb1e809d15», «f_a50c731b2807», «f_2e85259edd10», «f_5b75086de340», «f_323680fa872e», «f_7ec0741134bc», «f_799fe3779a3c», «f_4a37397f1192», «f_065e4a9ffb1c», «f_735c264c6fbc», «f_e98a8be398a5», «f_22c61c860b76», «f_34340d64eecd», «f_9bd5df50b658», «f_8b05d2192d2f», «f_8e4869120233», «f_77d0f2b861ed», «f_e0a633e60f34», «f_1063cbb5e893», «f_bfe73209733c», «f_6445c9f196d4»]
 
 theorem all_certified : all.all Fault.certified = true := by decide
 
