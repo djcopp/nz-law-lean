@@ -728,4 +728,9 @@ def «historic:s71B» : List Ref := [
   ⟨⟨«s71B», "5", some 5⟩, ⟨«s71H», "", none⟩⟩]
 theorem «historic:s71B:exist» : «historic:s71B».all Ref.exists = true := by decide
 
+/-- References in a savings or transitional provision to provisions as they stood before repeal. -/
+def «historic:s76» : List Ref := [
+  ⟨⟨«s76», "2", some 1⟩, ⟨«s24», "", none⟩⟩]
+theorem «historic:s76:exist» : «historic:s76».all Ref.exists = true := by decide
+
 end NzLaw.Gen.Plepa

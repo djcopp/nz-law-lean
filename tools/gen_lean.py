@@ -197,6 +197,7 @@ def main() -> None:
             "set_option maxRecDepth 100000\n",
             "namespace NzLaw.Faults", "open NzLaw\n"]
     names = []
+    n_titles = 0
     for t in faults:
         c = cands[t["cid"]]
         ev = evidence_for(c, t, insts)
@@ -212,6 +213,17 @@ def main() -> None:
                    (f"\n  evidence := some ({ev[0]})" if basis == ".proved" else ""))
         cert = ident(f"f_{t['cid']}:certified")
         out.append(f"theorem {cert} : {name}.certified = true := by decide\n")
+    sys.path.insert(0, str(ROOT / "tools"))
+    from check import cite
+    for t in (json.loads(l) for l in open(ROOT / "data" / "titles_triage.jsonl")):
+        if t["v"] != "fault":
+            continue
+        name = ident(f"f_{t['id']}")
+        names.append(name)
+        out.append(f"def {name} : Fault where\n  id := {lstr(t['id'])}\n  kind := {KIND[t['kind']]}\n"
+                   f"  basis := .mechanical\n  citation := {lstr(cite(insts[t['inst']], t['uid'], t['path']))}\n"
+                   f"  words := {lstr(t['named'])}\n  explanation := {lstr(t['why'])}\n")
+        n_titles += 1
     for f in reading:
         name = ident(f"f_{f['id']}")
         names.append(name)
@@ -226,7 +238,7 @@ def main() -> None:
            ["import NzLaw.Faults", ""]
     (ROOT / "NzLaw.lean").write_text("\n".join(root))
     print(f"refs in Lean: {tot_ok} in force, {tot_hist} historic; faults: {len(faults)} reviewed, "
-          f"{len(reading)} from reading", file=sys.stderr)
+          f"{n_titles} from the title screen, {len(reading)} from reading", file=sys.stderr)
 
 
 if __name__ == "__main__":

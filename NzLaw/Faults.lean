@@ -114,7 +114,87 @@ def «f_adcb3605d72e» : Fault where
   explanation := "Section 76(2) is a transitional rule for children taken into care before 1 January 1988 and limits ss 8, 18 and 24; ss 18 and 24 are repealed and the leave it governs could only have been taken decades ago. The subsection is spent but still printed as live."
 theorem «f_adcb3605d72e:certified» : «f_adcb3605d72e».certified = true := by decide
 
-def all : List Fault := [«f_0f4bac060249», «f_003ba5519070», «f_4865e2e1dd58», «f_0347bb6ca7f5», «f_dffe3565a5f9», «f_af696f3bf6eb», «f_4d9e16b2e690», «f_bcd001335846», «f_adcb3605d72e»]
+def «f_t-era-s137-fire» : Fault where
+  id := "t-era-s137-fire"
+  kind := .staleName
+  basis := .mechanical
+  citation := "ERA s 137(1)(a)(ix)"
+  words := "Fire Service Act 1975"
+  explanation := "The Authority's compliance-order power still lists breaches of ss 83, 83A and 83B of the Fire Service Act 1975, which the Fire and Emergency New Zealand Act 2017 repealed. The listed duties no longer exist under that Act."
+
+def «f_t-era-s137-hdsa» : Fault where
+  id := "t-era-s137-hdsa"
+  kind := .staleName
+  basis := .mechanical
+  citation := "ERA s 137(1)(a)(vii)"
+  words := "Health and Disability Services Act 1993"
+  explanation := "The compliance-order power lists s 11(3)(c) of the Health and Disability Services Act 1993, which is repealed."
+
+def «f_t-era-sch1A-hospitals» : Fault where
+  id := "t-era-sch1A-hospitals"
+  kind := .staleName
+  basis := .mechanical
+  citation := "ERA sch 1A"
+  words := "Hospitals Act 1957"
+  explanation := "Schedule 1A (employees protected on restructuring) covers services for 'any hospital, as defined by the Hospitals Act 1957'; that Act is repealed, so the definition the coverage rests on is in a repealed enactment."
+
+def «f_t-era-s150A-legal» : Fault where
+  id := "t-era-s150A-legal"
+  kind := .staleName
+  basis := .mechanical
+  citation := "ERA s 150A(3)(a)"
+  words := "Legal Services Act 2000"
+  explanation := "The exception for parties receiving legal aid names the Legal Services Act 2000, repealed and replaced by the Legal Services Act 2011."
+
+def «f_t-ecr-r69-ca» : Fault where
+  id := "t-ecr-r69-ca"
+  kind := .staleName
+  basis := .mechanical
+  citation := "ECR r 69(2)"
+  words := "Court of Appeal (Civil) Rules 1997"
+  explanation := "Security for costs on appeal applies 'rule 11 of the Court of Appeal (Civil) Rules 1997'; those rules were revoked and replaced by the Court of Appeal (Civil) Rules 2005, whose numbering differs."
+
+def «f_t-ecr-r32-dcr» : Fault where
+  id := "t-ecr-r32-dcr"
+  kind := .staleName
+  basis := .mechanical
+  citation := "ECR r 32"
+  words := "District Courts Rules 2014"
+  explanation := "Names the District Courts Rules 2014, renamed the District Court Rules 2014 by the District Court Act 2016."
+
+def «f_t-ecr-r27-ttpa» : Fault where
+  id := "t-ecr-r27-ttpa"
+  kind := .wrongWord
+  basis := .mechanical
+  citation := "ECR r 27(4A)"
+  words := "Trans-Tasman Procedings Act 2010"
+  explanation := "Misspells the Trans-Tasman Proceedings Act 2010 ('Procedings')."
+
+def «f_t-era-s13-is1908» : Fault where
+  id := "t-era-s13-is1908"
+  kind := .staleName
+  basis := .mechanical
+  citation := "ERA s 13(2)(a)"
+  words := "Incorporated Societies Act 1908"
+  explanation := "A society applying to register as a union may still show incorporation under the Incorporated Societies Act 1908; that Act is now repealed and societies that did not reregister under the 2022 Act have ceased, so the alternative is spent (also s 13(3) and s 14(1)(b))."
+
+def «f_t-siwa-s82-is1908» : Fault where
+  id := "t-siwa-s82-is1908"
+  kind := .staleName
+  basis := .mechanical
+  citation := "SIWA s 82(2)(a)"
+  words := "Incorporated Societies Act 1908"
+  explanation := "As ERA s 13: registration as a worker organisation still accepts incorporation under the repealed Incorporated Societies Act 1908."
+
+def «f_t-mwa-s9-apprent» : Fault where
+  id := "t-mwa-s9-apprent"
+  kind := .staleName
+  basis := .mechanical
+  citation := "MWA s 9(b)"
+  words := "Defence Act 1971; Post Office Act 1959; State Services Act 1962"
+  explanation := "The exclusion for apprentices lists indentures under the Defence Act 1971, the Post Office Act 1959 and the State Services Act 1962, all repealed decades ago."
+
+def all : List Fault := [«f_0f4bac060249», «f_003ba5519070», «f_4865e2e1dd58», «f_0347bb6ca7f5», «f_dffe3565a5f9», «f_af696f3bf6eb», «f_4d9e16b2e690», «f_bcd001335846», «f_adcb3605d72e», «f_t-era-s137-fire», «f_t-era-s137-hdsa», «f_t-era-sch1A-hospitals», «f_t-era-s150A-legal», «f_t-ecr-r69-ca», «f_t-ecr-r32-dcr», «f_t-ecr-r27-ttpa», «f_t-era-s13-is1908», «f_t-siwa-s82-is1908», «f_t-mwa-s9-apprent»]
 
 theorem all_certified : all.all Fault.certified = true := by decide
 
