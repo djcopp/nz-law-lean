@@ -57,10 +57,14 @@ uv run python tools/fetch.py        # official XML into src/ (not kept in git), 
 uv run python tools/parse.py        # build/<key>.json: units, subdivisions, definitions, links
 uv run python tools/refs.py         # build/refs.jsonl, build/links.jsonl: every reference, resolved
 uv run python tools/check.py        # build/candidates.jsonl: mechanical candidates (judged in data/triage.jsonl)
+uv run python tools/packets.py      # build/reading/: reading packets (readings themselves are run by model instances;
+                                    #   see tools/reading/first.md and verify.md; outputs in build/readings/)
+uv run python tools/collect_readings.py  # data/reading_faults.jsonl: confirmed findings + data/reading_review.json
 uv run python tools/gen_lean.py     # NzLaw/: structure, references, faults
 lake build                          # every theorem, checked by Lean's kernel
 tools/audit.sh                      # no sorry, no native_decide, no axioms declared; axioms behind sample theorems
 uv run python tools/export.py       # results/
+uv run python tools/report.py       # REPORT.md
 ```
 
 The judgments are inputs, kept in `data/`: `triage.jsonl` (each mechanical candidate: fault, intended, duplicate or
