@@ -52,6 +52,9 @@ def cite(inst: dict, uid: str, path: str = "") -> str:
         head = f"sch {uid[3:]}"
     elif uid == "front":
         head = "making statement"
+    elif re.fullmatch(r"(?:(?:pt|spt|sbpt)[^/]+/?)+", uid):
+        names = {"pt": "pt", "spt": "subpt", "sbpt": "subpt"}
+        head = " ".join(f"{names[p]} {lab}" for p, lab in re.findall(r"(sbpt|spt|pt)([^/]+)", uid))
     else:
         head = f"{uid[0]} {uid[1:]}"
     tail = ""
