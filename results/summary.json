@@ -1,0 +1,146 @@
+{
+ "corpus": {
+  "era": {
+   "title": "Employment Relations Act 2000",
+   "as_at": "2026-07-10",
+   "units_in_force": 630,
+   "subdivisions": 4163
+  },
+  "ha": {
+   "title": "Holidays Act 2003",
+   "as_at": "2023-12-20",
+   "units_in_force": 123,
+   "subdivisions": 744
+  },
+  "mwa": {
+   "title": "Minimum Wage Act 1983",
+   "as_at": "2023-12-20",
+   "units_in_force": 23,
+   "subdivisions": 116
+  },
+  "wpa": {
+   "title": "Wages Protection Act 1983",
+   "as_at": "2025-11-27",
+   "units_in_force": 24,
+   "subdivisions": 85
+  },
+  "plepa": {
+   "title": "Parental Leave and Employment Protection Act 1987",
+   "as_at": "2026-07-01",
+   "units_in_force": 144,
+   "subdivisions": 905
+  },
+  "epa": {
+   "title": "Equal Pay Act 1972",
+   "as_at": "2025-05-14",
+   "units_in_force": 97,
+   "subdivisions": 935
+  },
+  "vepa": {
+   "title": "Volunteers Employment Protection Act 1973",
+   "as_at": "2026-09-04",
+   "units_in_force": 72,
+   "subdivisions": 310
+  },
+  "siwa": {
+   "title": "Screen Industry Workers Act 2022",
+   "as_at": "2022-09-30",
+   "units_in_force": 119,
+   "subdivisions": 902
+  },
+  "ecr": {
+   "title": "Employment Court Regulations 2000",
+   "as_at": "2026-07-01",
+   "units_in_force": 112,
+   "subdivisions": 536
+  },
+  "erar": {
+   "title": "Employment Relations Authority Regulations 2000",
+   "as_at": "2023-12-20",
+   "units_in_force": 45,
+   "subdivisions": 262
+  },
+  "erpm": {
+   "title": "Employment Relations (Prescribed Matters) Regulations 2000",
+   "as_at": "2026-04-05",
+   "units_in_force": 9,
+   "subdivisions": 3
+  },
+  "erin": {
+   "title": "Employment Relations (Infringement and Reminder Notices) Regulations 2016",
+   "as_at": "2016-03-21",
+   "units_in_force": 8,
+   "subdivisions": 0
+  },
+  "ercg": {
+   "title": "Employment Relations (Code of Good Faith for Public Health Sector) Order 2006",
+   "as_at": "2006-12-22",
+   "units_in_force": 5,
+   "subdivisions": 0
+  },
+  "er6a": {
+   "title": "Employment Relations (Extending Part 6A Protections to Security Officers) Order 2021",
+   "as_at": "2021-03-29",
+   "units_in_force": 7,
+   "subdivisions": 9
+  },
+  "mwo": {
+   "title": "Minimum Wage Order 2026",
+   "as_at": "2026-02-16",
+   "units_in_force": 8,
+   "subdivisions": 68
+  },
+  "pler": {
+   "title": "Parental Leave and Employment Protection Regulations 2016",
+   "as_at": "2021-03-01",
+   "units_in_force": 24,
+   "subdivisions": 182
+  },
+  "siwr": {
+   "title": "Screen Industry Workers (Registrar Functions and Other Prescribed Matters) Regulations 2022",
+   "as_at": "nulldate",
+   "units_in_force": 9,
+   "subdivisions": 39
+  }
+ },
+ "references": {
+  "ok": 4214,
+  "external": 374,
+  "unresolved": 46,
+  "level": 4,
+  "inactive": 39,
+  "missing-sub": 4,
+  "missing-container": 1
+ },
+ "faults": 85,
+ "by_family": {
+  "logic": 13,
+  "reference": 12,
+  "wording": 41,
+  "outdated": 19
+ },
+ "by_kind": {
+  "logic/impossibleRule": 1,
+  "logic/contradiction": 8,
+  "logic/gap": 4,
+  "reference/wrongReference": 10,
+  "reference/refToInactive": 2,
+  "wording/missingWord": 6,
+  "wording/wrongWord": 26,
+  "wording/extraWord": 5,
+  "wording/figureSlip": 1,
+  "wording/punctuation": 3,
+  "outdated/staleName": 18,
+  "outdated/expired": 1
+ },
+ "by_basis": {
+  "reading": 66,
+  "proved": 8,
+  "mechanical": 11
+ },
+ "by_severity": {
+  "medium": 21,
+  "low": 64
+ },
+ "markup": 4
+}
