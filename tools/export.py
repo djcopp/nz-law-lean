@@ -14,9 +14,7 @@ are not faults in the law), results/summary.json.
 from __future__ import annotations
 
 import csv
-import hashlib
 import json
-import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -64,7 +62,7 @@ def main() -> None:
         if t["v"] != "fault":
             continue
         decl = f"NzLaw.Faults.«f_{t['cid']}»"
-        proved = f"«f_{t['cid']}»" in lean and f"basis := .proved" in lean.split(f"«f_{t['cid']}» : Fault")[1][:400]
+        proved = f"«f_{t['cid']}»" in lean and "basis := .proved" in lean.split(f"«f_{t['cid']}» : Fault")[1][:400]
         rows.append({"id": t["cid"], "family": t["family"], "kind": t["kind"],
                      "basis": "proved" if proved else "mechanical", "severity": t.get("sev", ""),
                      "citation": c["citation"], "official_url": url(c["inst"], c["uid"], c["path"]),
